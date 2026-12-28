@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content Planner</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Content Planner</h1>
+    <form id="add-form">
+      <label>Video title <input name="title" required maxlength="120"></label>
+      <label>Post date <input name="post_date" type="date"></label>
+      <button>Add video</button>
+    </form>
+    <p id="message" role="alert"></p>
+    <div id="board"></div>
+  </main>
+  <script type="module" src="/page.js"></script>
+</body>
+</html>
